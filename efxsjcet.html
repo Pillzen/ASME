@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ASME EFx India 2027 — Coming Soon</title>
+<meta name="description" content="ASME EFx India 2027, hosted by SJCET Palai. The full site is on its way." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --orange: #f06424;
+    --orange-dark: #b94416;
+    --ink: #211b18;
+    --paper: #fff8f6;
+    --teal: #0c625f;
+    --coral: #f6b6a0;
+    --line: #e7d4cd;
+    --mono: "Space Mono", monospace;
+    --outfit: "Outfit", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    height: 100%;
+    margin: 0;
+  }
+
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 32px;
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(rgba(225, 195, 184, 0.4) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(225, 195, 184, 0.4) 1px, transparent 1px);
+    background-size: 42px 42px;
+    color: var(--ink);
+    font-family: var(--outfit);
+    overflow: hidden;
+  }
+
+  .stage {
+    position: relative;
+    width: 100%;
+    max-width: 620px;
+    text-align: center;
+  }
+
+  .ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border: 1px solid rgba(240, 100, 36, 0.35);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+
+  .ring-outer {
+    width: 560px;
+    height: 560px;
+    animation: spin 40s linear infinite;
+  }
+
+  .ring-inner {
+    width: 380px;
+    height: 380px;
+    border-color: rgba(12, 98, 95, 0.28);
+    animation: spin 28s linear infinite reverse;
+  }
+
+  @keyframes spin {
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+  }
+
+  .content {
+    position: relative;
+    z-index: 1;
+    animation: rise 0.8s ease both;
+  }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 26px;
+    padding: 8px 14px;
+    border: 1px solid #f2af8d;
+    background: #fff0ea;
+    color: var(--orange-dark);
+    font: 11px var(--mono);
+    letter-spacing: 0.4px;
+  }
+
+  .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--orange);
+    animation: pulse 1.8s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.35; }
+  }
+
+  h1 {
+    margin: 0 0 18px;
+    font-size: clamp(40px, 7vw, 64px);
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -2.5px;
+  }
+
+  h1 em {
+    color: var(--orange-dark);
+    font-style: normal;
+  }
+
+  p.lede {
+    max-width: 440px;
+    margin: 0 auto 36px;
+    color: #6f5e57;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .meta {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    font: 12px var(--mono);
+    color: var(--teal);
+  }
+
+  .meta span strong {
+    display: block;
+    margin-top: 2px;
+    color: var(--ink);
+    font-family: var(--outfit);
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--orange);
+    color: var(--orange-dark);
+    font: 12px var(--mono);
+    text-decoration: none;
+    transition: opacity 0.15s ease;
+  }
+
+  .contact:hover {
+    opacity: 0.75;
+  }
+
+  .brand {
+    margin-top: 56px;
+    color: #a08b83;
+    font: 10px var(--mono);
+    letter-spacing: 1px;
+  }
+
+  @media (max-width: 500px) {
+    .ring-outer { width: 400px; height: 400px; }
+    .ring-inner { width: 270px; height: 270px; }
+    .meta { gap: 16px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="stage">
+    <div class="ring ring-outer"></div>
+    <div class="ring ring-inner"></div>
+
+    <div class="content">
+      <span class="eyebrow"><span class="dot"></span> COMING SOON!</span>
+
+      <h1>ASME EFx<br /><em>India 2027</em></h1>
+
+      <p class="lede">
+        The full event site is on its way. In the meantime, here's what's confirmed —
+        the rest is coming together behind the scenes.
+      </p>
+
+      <div class="meta">
+        <span>DATES<strong>21–24 January 2027</strong></span>
+        <span>VENUE<strong>SJCET, Palai, Kerala</strong></span>
+        <span>HOST<strong>ASME SJCET</strong></span>
+      </div>
+
+      <a class="contact" href="mailto:asme@sjcetpalai.ac.in">Questions in the meantime? Reach out →</a>
+
+      <div class="brand">HOSTED BY ASME SJCET</div>
+    </div>
+  </div>
+
+</body>
+</html>
